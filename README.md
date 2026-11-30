@@ -1,31 +1,75 @@
 # AI Engineering Portfolio — Huda Mohsin
 
-A collection of practical projects focused on **Generative AI, agentic workflows, Retrieval-Augmented Generation (RAG), document intelligence, and backend APIs**.
+A practical AI engineering portfolio focused on **Generative AI, agentic workflows, Retrieval-Augmented Generation (RAG), document intelligence, SQL agents, and business-process automation**.
 
-The repositories are structured as demonstrable portfolio projects. Each README distinguishes implemented local functionality from optional cloud integrations or future production work.
+The repository groups portfolio work into focused projects so each solution can be evaluated independently.
 
 ## Featured projects
 
-| Project | Focus | Technologies |
+| Project | What it demonstrates | Technologies |
 |---|---|---|
-| [Multi-Agent Medical Staffing & Shift Allocation](https://github.com/SyedaHuda09/medical-staffing-multi-agent) | Explainable staffing allocation pipeline, specialist agents, constraints, and REST API | Python, Pydantic, FastAPI, PyTest |
-| [Financial Document Intelligence RAG](financial-document-intelligence/) | PDF ingestion, chunking, grounded retrieval, source/page attribution, and service boundaries | Python, LangChain, OpenAI, FAISS, Textract adapter, OpenSearch adapter |
-| [Agentic Financial Research Copilot](agentic-financial-research-copilot/) | Agent routing across retrieval and deterministic calculation tools, with grounded answers | Python, tool calling, RAG, FastAPI |
-| [Natural Language SQL Agent](natural-language-sql-agent/) | Natural-language-to-SQL generation with a read-only validation layer and API | Python, LangChain, SQLAlchemy, SQLite, FastAPI, PyTest |
-| [Job Application Automation](job-application-automation/) | Workflow automation for job-application tracking | n8n |
+| [Multi-Agent Medical Staffing & Shift Allocation](../medical-staffing-multi-agent) | Explainable staffing allocation, constraints, specialist pipeline stages, REST API | Python, Pydantic, FastAPI, PyTest |
+| [Financial Document Intelligence](financial-document-intelligence/) | Document ingestion, chunking, retrieval, grounded answers, source attribution | Python, LangChain, OpenAI, FAISS, document-processing adapters |
+| [Agentic Financial Research Copilot](agentic-financial-research-copilot/) | Tool routing, retrieval, deterministic calculations, grounded responses | Python, RAG, tool calling, FastAPI |
+| [Natural Language SQL Agent](natural-language-sql-agent/) | Natural-language-to-SQL generation with validation and API boundaries | Python, LangChain, SQLAlchemy, SQLite, FastAPI, PyTest |
+| [Job Application Automation](job-application-automation/) | Structured workflow automation for job-application processes | n8n |
 
-## Core areas
+## Core strengths
 
-- Python backend and REST API development
-- LLM integration, tool calling, and agent workflows
-- Retrieval-Augmented Generation and document processing
-- SQL generation and structured data access
-- Testing, validation, and responsible handling of sensitive data
+### Generative AI
+- LLM application development
+- OpenAI integrations
+- Prompt and tool/function calling patterns
+- Agent-style workflows
 
-## Running the projects
+### RAG & Document Intelligence
+- document ingestion
+- chunking and retrieval
+- grounded question answering
+- source attribution
+- document-processing workflows
 
-Each project has its own README and dependency file. Follow the instructions in the relevant project directory.
+### Backend & Data
+- Python
+- FastAPI
+- SQL
+- SQLAlchemy
+- PostgreSQL-oriented application design
+- API validation and testing
 
-## Responsible use
+### Automation
+- business-process automation
+- workflow orchestration
+- structured human-in-the-loop workflows
 
-Projects use synthetic/demo data. Do not upload private documents, credentials, customer records, medical data, or other sensitive information. Cloud adapters and deployment paths are identified explicitly; they should not be interpreted as proof of a live cloud deployment.
+## Engineering approach
+
+I focus on making AI systems **useful, testable, explainable, and connected to real business workflows**.
+
+Where a decision requires deterministic enforcement, the portfolio favors explicit validation and business rules rather than allowing an LLM to make unrestricted decisions.
+
+## Responsible AI
+
+Portfolio projects use synthetic/demo data unless explicitly stated otherwise.
+
+Do not upload credentials, private customer records, medical information, confidential financial documents, or other sensitive material to these repositories.
+
+Cloud integrations, adapters, and roadmap items are labeled separately from functionality that is currently implemented.
+
+## Running a project
+
+Each project contains its own README and dependency instructions.
+
+Start with the project that best matches the role you are targeting:
+
+- **AI / GenAI:** Financial Document Intelligence
+- **Agentic AI:** Agentic Financial Research Copilot
+- **Backend AI:** Natural Language SQL Agent
+- **Automation:** Job Application Automation
+- **Decision-support systems:** Multi-Agent Medical Staffing
+
+## Career direction
+
+**AI Engineering → AI Solutions → AI Project Management**
+
+I am particularly interested in roles where technical AI delivery meets business requirements, stakeholder communication, process improvement, and project execution.
